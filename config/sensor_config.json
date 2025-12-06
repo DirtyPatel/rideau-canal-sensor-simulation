@@ -1,0 +1,16 @@
+{
+    "locations": [
+        {
+            "name": "Dow's Lake",
+            "deviceId": "dows-lake-sensor"
+        },
+        {
+            "name": "Fifth Avenue",
+            "deviceId": "fifth-avenue-sensor"
+        },
+        {
+            "name": "NAC",
+            "deviceId": "nac-sensor"
+        }
+    ]
+}
