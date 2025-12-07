@@ -10,7 +10,7 @@ import threading
 load_dotenv()
 
 # Read interval
-SEND_INTERVAL = int(os.getenv("SEND_INTERVAL", 10))
+SEND_INTERVAL = int(os.getenv("SEND_INTERVAL", 5))
 
 # Device connection strings
 CONNECTION_STRINGS = {
