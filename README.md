@@ -1,6 +1,6 @@
 # Rideau Canal Sensor Simulation
 
-This repository contains the IoT sensor simulator for the Rideau Canal real-time monitoring system.  
+This repository contains the Python-based IoT sensor simulator for the Rideau Canal real-time monitoring system.  
 It generates realistic sensor data and sends it to Azure IoT Hub every 10 seconds.
 
 ## Features
@@ -18,16 +18,15 @@ It generates realistic sensor data and sends it to Azure IoT Hub every 10 second
   "snowAccumulation": 9.8
 }
 
-- Multi-threaded (each sensor runs independently)
-- Integrates with Azure IoT Hub using Device SDK
-- Easy to configure via `.env`
+- Sends data at a fixed interval (e.g., every 10 seconds)
 
+- Each location can run independently
 
-Data is sent using the Azure IoT Device SDK for Python.
+- Integrates with Azure IoT Hub using the Azure IoT Device SDK for Python
 
-This acts as the "sensor layer" for the full monitoring pipeline.
+- Fully configurable using environment variables in .env
 
- Setup Instructions
+ ## Setup Instructions
 1. Install dependencies
 pip install -r requirements.txt
 
@@ -41,4 +40,4 @@ IOTHUB_DEVICE_CONNECTION_STRING="your-device-connection-string"
 python sensor_simulator.py
 
 
-And then  see real-time messages being uploaded to IoT Hub.
+This simulator pretends to be three real sensors placed around the Rideau Canal. It continuously sends environmental readings to IoT Hub so the rest of the pipeline (Stream Analytics, Cosmos DB, Blob Storage, Dashboard) can process and display the data in real time.
